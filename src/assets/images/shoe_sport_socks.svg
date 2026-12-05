@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F1EA"/>
+  <ellipse cx="205" cy="242" rx="106" ry="13" fill="#141824" fill-opacity="0.1"/>
+  <!-- Back Cobalt Sport Sock -->
+  <g transform="translate(36 -8)">
+    <path d="M168 68 H212 V176 C212 192 222 204 246 212 C264 218 268 232 254 240 C236 246 186 242 172 226 C164 216 168 198 168 178 Z" fill="#1646B8"/>
+    <path d="M168 82 H212 M168 92 H212" stroke="#FFFFFF" stroke-width="4"/>
+  </g>
+  <!-- Front Crisp White Crew Sock -->
+  <path d="M130 76 H178 V184 C178 200 188 214 214 222 C234 228 238 242 222 250 C202 256 148 252 134 236 C126 226 130 208 130 188 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+  <!-- Ribbed cuff & sporty stripes -->
+  <path d="M131 90 H177 M131 100 H177" stroke="#1646B8" stroke-width="5"/>
+  <path d="M131 110 H177" stroke="#141824" stroke-width="3"/>
+  <!-- Cushioned heel & toe accent -->
+  <path d="M130 198 C144 198 152 214 140 228" fill="#E2E8F0"/>
+  <path d="M210 221 C230 227 234 241 218 249 L204 251 C198 240 200 228 210 221 Z" fill="#E2E8F0"/>
+</svg>

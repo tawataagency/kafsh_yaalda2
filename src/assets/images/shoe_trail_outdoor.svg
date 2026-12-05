@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F1EA"/>
+  <ellipse cx="204" cy="236" rx="138" ry="16" fill="#141824" fill-opacity="0.12"/>
+  <!-- Outdoor trail sneaker -->
+  <path d="M64 198 L82 132 C98 122 122 122 144 134 C168 118 192 122 216 144 C248 166 286 172 324 186 C338 192 340 206 326 212 L72 212 C60 212 60 206 64 198 Z" fill="#5D6B4A"/>
+  <!-- Suede overlays -->
+  <path d="M64 198 L88 164 L132 178 L116 208 L70 208 Z" fill="#3E4732"/>
+  <path d="M238 166 C272 172 308 180 330 194 L326 210 L234 210 Z" fill="#3E4732"/>
+  <!-- Lace eyelets & cord laces -->
+  <path d="M160 132 L180 144 M176 142 L198 154 M194 152 L214 164" stroke="#EAB308" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M148 144 L218 172" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <!-- Lugged trail outsole -->
+  <path d="M60 208 L334 206 C336 218 326 226 310 226 L70 226 C58 226 56 216 60 208 Z" fill="#D6D0C4"/>
+  <path d="M62 224 L328 222 L322 232 L308 232 L304 226 L292 226 L288 232 L272 232 L268 226 L254 226 L250 232 L234 232 L230 226 L130 226 L126 232 L110 232 L106 226 L92 226 L88 232 L72 232 Z" fill="#1F242D"/>
+</svg>

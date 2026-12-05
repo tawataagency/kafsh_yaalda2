@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F4F1EA"/>
+  <ellipse cx="205" cy="232" rx="132" ry="16" fill="#141824" fill-opacity="0.1"/>
+  <!-- Back slip-on shoe -->
+  <g transform="translate(24 -18)">
+    <path d="M88 186 C100 132 142 114 185 118 C215 121 236 144 268 158 C295 170 315 174 322 190 C325 198 318 205 300 206 L94 206 C82 206 84 196 88 186 Z" fill="#2A3142"/>
+    <path d="M88 198 L318 198 C321 206 312 214 294 214 L98 214 C85 214 84 205 88 198 Z" fill="#E9E5DC"/>
+    <path d="M120 136 C135 128 154 128 164 140" stroke="#1646B8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Foreground slip-on shoe -->
+  <path d="M68 202 C82 142 126 122 174 126 C208 130 232 156 268 172 C298 185 322 188 330 204 C334 213 326 222 306 223 L78 223 C64 223 64 212 68 202 Z" fill="#181D29"/>
+  <!-- Elastic gore & texture -->
+  <path d="M150 132 L176 164 C162 170 144 166 135 154 Z" fill="#2C3548"/>
+  <path d="M98 148 C118 138 142 140 154 156" stroke="#475569" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <!-- Heel pull loop -->
+  <path d="M78 164 C70 156 76 144 88 148" stroke="#1646B8" stroke-width="6" stroke-linecap="round"/>
+  <!-- White cushioned sole -->
+  <path d="M64 212 C125 218 258 216 332 210 C335 220 326 230 306 231 L76 231 C62 231 60 220 64 212 Z" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="2"/>
+  <path d="M74 225 H316" stroke="#1646B8" stroke-width="2.5" stroke-opacity="0.35"/>
+</svg>

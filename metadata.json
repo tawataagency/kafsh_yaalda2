@@ -1,0 +1,8 @@
+{
+  "name": "فروشگاه کفش یلدا ۲",
+  "description": "پیش‌نمایش فروشگاه اینترنتی  کفش یلدا  — فروش آنلاین انواع کفش، کتونی، کفش‌های اسپرت، روزمره و مدل‌های به‌روز، با تمرکز بر مد، استایل و راحتی.\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
